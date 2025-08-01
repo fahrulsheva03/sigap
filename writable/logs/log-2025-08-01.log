@@ -1,0 +1,1775 @@
+ERROR - 2025-08-01 06:46:14 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `je...', 0)
+#1 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `je...')
+#2 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `je...')
+#3 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `je...', Array, false)
+#4 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\wahyu\app\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+#9 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+#10 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\wahyu\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-08-01 06:46:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: superadmin/pengajuan/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:46:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Vel omnis optio aut\', \'2025-08-01 06:46:14\', \'2025-08-01 06:46:14\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Vel omnis optio aut\', \'2025-08-01 06:46:14\', \'2025-08-01 06:46:14\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:46:14 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Vel omnis optio aut\', \'2025-08-01 06:46:14\', \'2025-08-01 06:46:14\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Vel omnis optio aut\', \'2025-08-01 06:46:14\', \'2025-08-01 06:46:14\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Vel omnis optio aut\', \'2025-08-01 06:46:14\', \'2025-08-01 06:46:14\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-01 06:49:22 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `je...', 0)
+#1 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `je...')
+#2 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `je...')
+#3 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `je...', Array, false)
+#4 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\wahyu\app\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+#9 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+#10 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\wahyu\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-08-01 06:49:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: superadmin/pengajuan/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:49:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Labore non reiciendi\', \'2025-08-01 06:49:22\', \'2025-08-01 06:49:22\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Labore non reiciendi\', \'2025-08-01 06:49:22\', \'2025-08-01 06:49:22\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:49:22 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Labore non reiciendi\', \'2025-08-01 06:49:22\', \'2025-08-01 06:49:22\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Labore non reiciendi\', \'2025-08-01 06:49:22\', \'2025-08-01 06:49:22\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Labore non reiciendi\', \'2025-08-01 06:49:22\', \'2025-08-01 06:49:22\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-01 06:50:40 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `je...', 0)
+#1 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `je...')
+#2 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `je...')
+#3 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `je...', Array, false)
+#4 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\wahyu\app\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+#9 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+#10 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\wahyu\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-08-01 06:50:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: superadmin/pengajuan/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:50:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Itaque non est labor\', \'2025-08-01 06:50:40\', \'2025-08-01 06:50:40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Itaque non est labor\', \'2025-08-01 06:50:40\', \'2025-08-01 06:50:40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:50:40 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Itaque non est labor\', \'2025-08-01 06:50:40\', \'2025-08-01 06:50:40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Itaque non est labor\', \'2025-08-01 06:50:40\', \'2025-08-01 06:50:40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Permohonan\', \'Itaque non est labor\', \'2025-08-01 06:50:40\', \'2025-08-01 06:50:40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-01 06:52:59 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `je...', 0)
+#1 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `je...')
+#2 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `je...')
+#3 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `je...', Array, false)
+#4 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\wahyu\app\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+#9 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+#10 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\wahyu\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-08-01 06:52:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: superadmin/pengajuan/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:52:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Ut ea excepteur proi\', \'2025-08-01 06:52:59\', \'2025-08-01 06:52:59\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Ut ea excepteur proi\', \'2025-08-01 06:52:59\', \'2025-08-01 06:52:59\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:52:59 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Ut ea excepteur proi\', \'2025-08-01 06:52:59\', \'2025-08-01 06:52:59\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Ut ea excepteur proi\', \'2025-08-01 06:52:59\', \'2025-08-01 06:52:59\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Ut ea excepteur proi\', \'2025-08-01 06:52:59\', \'2025-08-01 06:52:59\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\SuperAdmin\PengajuanController.php(49): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-01 06:54:16 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `je...', 0)
+#1 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `je...')
+#2 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `je...')
+#3 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `je...', Array, false)
+#4 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\BaseModel.php(840): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Model.php(802): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\wahyu\app\Controllers\SuperAdmin\PengajuanController.php(51): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+#9 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+#10 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\wahyu\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\wahyu\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-08-01 06:54:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: superadmin/pengajuan/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(51): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:54:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Sunt consequatur No\', \'2025-08-01 06:54:16\', \'2025-08-01 06:54:16\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Sunt consequatur No\', \'2025-08-01 06:54:16\', \'2025-08-01 06:54:16\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\SuperAdmin\PengajuanController.php(51): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:54:16 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Sunt consequatur No\', \'2025-08-01 06:54:16\', \'2025-08-01 06:54:16\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Sunt consequatur No\', \'2025-08-01 06:54:16\', \'2025-08-01 06:54:16\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (\'Gangguan\', \'Sunt consequatur No\', \'2025-08-01 06:54:16\', \'2025-08-01 06:54:16\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `jenis` (`jenis_name`, `judul`, `created_at`, `updated_at`) VALUES (:jenis_name:, :judul:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(840): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(802): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\SuperAdmin\PengajuanController.php(51): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->store()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 06:55:52 --> ErrorException: Undefined array key "description"
+[Method: GET, Route: superadmin/pengajuan]
+in APPPATH\Views\superadmin\pengajuan\index.php on line 45.
+ 1 APPPATH\Views\superadmin\pengajuan\index.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "description"', 'C:\\xampp\\htdocs\\wahyu\\app\\Views\\superadmin\\pengajuan\\index.php', 45)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wahyu\\app\\Views\\superadmin\\pengajuan\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('superadmin/pengajuan/index', [], true)
+ 5 APPPATH\Controllers\SuperAdmin\PengajuanController.php(23): view('superadmin/pengajuan/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SuperAdmin\PengajuanController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuperAdmin\PengajuanController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:23:24 --> Error: Undefined constant Kint\Renderer\AbstractRenderer::SORT_FULL
+[Method: GET, Route: superadmin/orders/incoming]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:55 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/incoming]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:55 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/incoming]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:56 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/incoming]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:57 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:58 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/home]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:24:59 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:03 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:04 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:04 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:05 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:05 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:05 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:06 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:06 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:06 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:07 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: superadmin/orders/completed]
+in APPPATH\Config\Kint.php on line 44.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:46 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:25:47 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:26:04 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:26:05 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:26:05 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:26:21 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:28:52 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:28:52 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:31:02 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:35:21 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:06 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:07 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:08 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:08 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:10 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: superadmin/orders/completed]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:11 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: login]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:12 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: user/dashboard]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:13 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: user/order]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:14 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: user/daftar]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:38:20 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:03 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:04 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:04 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:05 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:05 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:06 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:07 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:07 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:07 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:08 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:39:09 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:40:22 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:40:23 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:40:23 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:42:35 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:51:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:51:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:51:59 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:51:59 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:51:59 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:52:00 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:52:00 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:52:00 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:52:01 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:52:04 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:55 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:55 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:56 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:56 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:56 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:54:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:59:07 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:59:07 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:59:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 14:59:42 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:00:09 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:00:26 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:22 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:55 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:56 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:57 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:58 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:59 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:01:59 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:02:02 --> Error: Access to undeclared static property Kint\Kint::$depth_limit
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:04:31 --> Error: Call to undefined method Kint\Kint::setDepthLimit()
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:04:32 --> Error: Call to undefined method Kint\Kint::setDepthLimit()
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:04:33 --> Error: Call to undefined method Kint\Kint::setDepthLimit()
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 15:06:21 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 16:48:53 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 16:48:55 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 533.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(498): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:42 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:43 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:44 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:44 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:44 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:20:45 --> Error: Class "Kint\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 536.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:21:56 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:42 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:42 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:43 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:43 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:45 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:52 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:52 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:53 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:53 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:53 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:54 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:54 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:54 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:24:54 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:25:48 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:25:53 --> Error: Class "Kint\Renderer\RichRenderer" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 550.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:27:25 --> ErrorException: include(C:\xampp\htdocs\wahyu\vendor\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in VENDORPATH\composer\ClassLoader.php on line 576.
+ 1 VENDORPATH\composer\ClassLoader.php(576): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\wahyu\\vendor\\composer\\ClassLoader.php', 576)
+ 2 VENDORPATH\composer\ClassLoader.php(576): include()
+ 3 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(534): Composer\Autoload\ClassLoader->loadClass('Config\\Kint')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 6 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 7 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:27:27 --> ErrorException: include(C:\xampp\htdocs\wahyu\vendor\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in VENDORPATH\composer\ClassLoader.php on line 576.
+ 1 VENDORPATH\composer\ClassLoader.php(576): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\wahyu\\vendor\\composer\\ClassLoader.php', 576)
+ 2 VENDORPATH\composer\ClassLoader.php(576): include()
+ 3 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(534): Composer\Autoload\ClassLoader->loadClass('Config\\Kint')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 6 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 7 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:27:28 --> ErrorException: include(C:\xampp\htdocs\wahyu\vendor\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in VENDORPATH\composer\ClassLoader.php on line 576.
+ 1 VENDORPATH\composer\ClassLoader.php(576): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\wahyu\\vendor\\composer\\ClassLoader.php', 576)
+ 2 VENDORPATH\composer\ClassLoader.php(576): include()
+ 3 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(534): Composer\Autoload\ClassLoader->loadClass('Config\\Kint')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 6 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 7 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:27:28 --> ErrorException: include(C:\xampp\htdocs\wahyu\vendor\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in VENDORPATH\composer\ClassLoader.php on line 576.
+ 1 VENDORPATH\composer\ClassLoader.php(576): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\wahyu\\vendor\\composer\\ClassLoader.php', 576)
+ 2 VENDORPATH\composer\ClassLoader.php(576): include()
+ 3 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\wahyu\\vendor\\composer/../../app/Config/Kint.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(534): Composer\Autoload\ClassLoader->loadClass('Config\\Kint')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 6 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 7 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:29:37 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:29:43 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:31:15 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: /]
+in APPPATH\Config\Kint.php on line 18.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:31:17 --> Error: Class "Kint\Renderer\AbstractRenderer" not found
+[Method: GET, Route: /]
+in APPPATH\Config\Kint.php on line 18.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:41 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:42 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:43 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:44 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:44 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:33:44 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:41:43 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(127): CodeIgniter\Boot::initializeKint()
+ 4 ROOTPATH\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:13 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:15 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:15 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:16 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:16 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:16 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:17 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:17 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:17 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:17 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:17 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:18 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:19 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:19 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:19 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:19 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:20 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:20 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:20 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:20 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:20 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:21 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:21 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:21 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:21 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:22 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:22 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:22 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:22 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:22 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:23 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:23 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:23 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:23 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:24 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:24 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:24 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:24 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:24 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:25 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:25 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:25 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:25 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:25 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:26 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:26 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:26 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:26 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 17:43:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:21:57 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:26 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:27 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:28 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 18:22:28 --> Error: Class "Config\Kint" not found
+[Method: GET, Route: /]
+in SYSTEMPATH\Autoloader\Autoloader.php on line 534.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(500): CodeIgniter\Autoloader\Autoloader->configureKint()
+ 2 SYSTEMPATH\Boot.php(331): CodeIgniter\Autoloader\Autoloader->initializeKint(true)
+ 3 SYSTEMPATH\Boot.php(57): CodeIgniter\Boot::initializeKint()
+ 4 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
